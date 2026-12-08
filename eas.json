@@ -1,0 +1,29 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://home-ai--dmn8nc6sa4.expo.app",
+        "EXPO_PUBLIC_NEON_REALTIME_URL": "wss://ep-frosty-voice-bgnn2ldp.rt.c-9.eu-central-1.aws.neon.tech/"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://home-ai.expo.app",
+        "EXPO_PUBLIC_NEON_REALTIME_URL": "wss://ep-frosty-voice-bgnn2ldp.rt.c-9.eu-central-1.aws.neon.tech/"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
